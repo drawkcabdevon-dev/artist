@@ -1,4 +1,6 @@
-# Artist Website — Skullabore Demo
+# artist — Skullabore Demo
+
+Repository: [drawkcabdevon-dev/artist](https://github.com/drawkcabdevon-dev/artist)
 
 An artist-first editorial/blog + merch demo site for Skullabore, the Bajan
 artist behind "Nuh Tek Diss Easy" — the record that carried Barbados to #1 in
@@ -15,7 +17,7 @@ shown are real, as reported in December 2026 (see Credits / sources).
 
 - **GitHub Pages:** once Pages is enabled for this repository (Settings →
   Pages → deploy from the `main` branch, root folder), the site is served at
-  the repository's `github.io` URL.
+  <https://drawkcabdevon-dev.github.io/artist/>.
 - **Locally:** open `index.html` in any modern browser, or serve the folder:
 
   ```sh
@@ -23,8 +25,9 @@ shown are real, as reported in December 2026 (see Credits / sources).
   # then visit http://localhost:8000
   ```
 
-The whole site is a single self-contained `index.html` — all images are
-inlined as data URIs, so there are no asset files to deploy. The only network
+The whole site is a single self-contained `index.html` (~1.8 MB) — every
+image is inlined once as a WebP data URI and reused wherever it repeats, so
+there are no asset files to deploy. The only network
 dependency is the Archivo typeface from Google Fonts (with system-font
 fallbacks if it cannot load); outbound links go to the artist's streaming and
 social pages.
