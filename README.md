@@ -25,7 +25,7 @@ shown are real, as reported in December 2026 (see Credits / sources).
   # then visit http://localhost:8000
   ```
 
-The whole site is a single self-contained `index.html` (~1.8 MB) — every
+The whole site is a single self-contained `index.html` (~1.7 MB) — every
 image is inlined once as a WebP data URI and reused wherever it repeats, so
 there are no asset files to deploy. The only network
 dependency is the Archivo typeface from Google Fonts (with system-font
